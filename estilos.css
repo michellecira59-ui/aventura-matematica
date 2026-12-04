@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff0f5;
+    color: #713b55;
+}
+
+header {
+    background-color: #e88eb5;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 4px 12px #e8b6cc;
+}
+
+main h2 {
+    color: #d65f96;
+    margin-bottom: 15px;
+}
+
+main p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+footer {
+    background-color: #e88eb5;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    font-size: 16px;
+}
+.formula {
+    background-color: #ffe0ed;
+    color: #c74783;
+    font-size: 30px;
+    font-weight: bold;
+    padding: 20px;
+    margin: 25px auto;
+    border-radius: 15px;
+    max-width: 300px;
+}
+#actividad {
+    margin: 40px auto;
+    padding: 30px;
+    max-width: 900px;
+    background-color: #fff;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 4px 12px #e8b6cc;
+}
+
+#actividad h2 {
+    color: #d65f96;
+    margin-bottom: 15px;
+}
+
+#actividad ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px;
+}
+
+#actividad li {
+    background-color: #ffe0ed;
+    color: #b94378;
+    padding: 10px 15px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+#sopa {
+    display: grid;
+    grid-template-columns: repeat(12, 38px);
+    justify-content: center;
+    gap: 4px;
+    margin: 25px auto;
+}
+
+.celda {
+    width: 38px;
+    height: 38px;
+    border: 1px solid #e88eb5;
+    background-color: #fff0f5;
+    color: #713b55;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.celda:hover {
+    background-color: #ffc5dc;
+}
+
+.celda.seleccionada {
+    background-color: #e88eb5;
+    color: white;
+}
+
+#mensaje {
+    color: #c74783;
+    font-weight: bold;
+    margin-top: 20px;
+}
+.celda.encontrada {
+    background-color: #d98ab0;
+    color: white;
+    border: 2px solid #bd5485;
+    cursor: default;
+}
+
+.botones-juego {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px;
+}
+
+.botones-juego button {
+    background-color: #e88eb5;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.botones-juego button:hover {
+    background-color: #cf6798;
+}
+
+#progreso {
+    color: #c74783;
+    font-weight: bold;
+    margin-top: 15px;
+}
